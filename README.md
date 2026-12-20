@@ -5,6 +5,8 @@
 [English](README.en.md) · [数据文件格式](数据文件格式.md) · [开发与贡献](CONTRIBUTING.md) · [更新记录](CHANGELOG.md)
 
 ReadTrace 是独立开发的 Obsidian 社区插件，与腾讯、微信读书或 Obsidian 官方没有隶属关系。当前版本为 `0.1.0`，最低要求 Obsidian `1.9.0`。
+<img width="1513" height="1367" alt="image" src="https://github.com/user-attachments/assets/0271a94e-e770-46fd-a935-4336e721dd7c" />
+
 
 ## 可以做什么
 
