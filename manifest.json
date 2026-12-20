@@ -1,0 +1,9 @@
+{
+  "id": "weread-traces",
+  "name": "读痕 ReadTrace",
+  "version": "0.1.0",
+  "minAppVersion": "1.9.0",
+  "description": "把微信读书的书架、阅读进度、划线与想法整理进 Obsidian：双文件隔离、稳定 block ID、幂等写入。",
+  "author": "readtrace",
+  "isDesktopOnly": false
+}
